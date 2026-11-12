@@ -358,6 +358,7 @@
 			<xsd:extension base="xsd:string">
 				<xsd:attribute name="from" type="xsd:string"/>
 				<xsd:attribute name="import" type="xsd:string"/>
+				<xsd:attribute name="localised" type="xsd:boolean" default="false"/>
 				<xsd:attribute name="encoding" type="xsd:string"/>
 			</xsd:extension>
 		</xsd:simpleContent>
