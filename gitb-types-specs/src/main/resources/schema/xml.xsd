@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (C) 2026 European Union
+  ~
+  ~ Licensed under the EUPL, Version 1.2 or - as soon they will be approved by the European Commission - subsequent
+  ~ versions of the EUPL (the "Licence"); You may not use this work except in compliance with the Licence.
+  ~
+  ~ You may obtain a copy of the Licence at:
+  ~
+  ~ https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software distributed under the Licence is distributed on an
+  ~ "AS IS" basis, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the Licence for
+  ~ the specific language governing permissions and limitations under the Licence.
+  -->
+
+<!--
+    Local, minimal declaration of the xml:lang attribute of the reserved XML namespace, so that the GITB schemas can
+    reference it (xsd:attribute ref="xml:lang") without needing to retrieve the W3C's schema (http://www.w3.org/2001/xml.xsd)
+    at build or validation time. The definition is equivalent to the one for this attribute in the W3C's schema: a
+    language code (as defined by BCP 47/xsd:language) or the empty string (no language information).
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://www.w3.org/XML/1998/namespace"
+           xml:lang="en">
+
+    <xs:attribute name="lang">
+        <xs:simpleType>
+            <xs:union memberTypes="xs:language">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                        <xs:enumeration value=""/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:union>
+        </xs:simpleType>
+    </xs:attribute>
+
+</xs:schema>

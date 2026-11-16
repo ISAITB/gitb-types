@@ -21,6 +21,8 @@
             elementFormDefault="qualified">
 
     <xsd:import namespace="http://www.gitb.com/core/v1/" schemaLocation="gitb_core.xsd"/>
+    <!-- Used to optionally record the language (xml:lang) of a report's content -->
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="xml.xsd"/>
 
     <!-- Root elements -->
     <xsd:element name="TestCaseReport" type="TestCaseReportType"/>
@@ -36,6 +38,8 @@
             <xsd:element name="metadata" type="ReportMetadata"/>
             <xsd:element name="overview" type="ConformanceOverview"/>
         </xsd:sequence>
+        <!-- The language of the report's content -->
+        <xsd:attribute ref="xml:lang" use="optional"/>
     </xsd:complexType>
 
     <!-- The content of a conformance overview report -->
@@ -146,6 +150,8 @@
             <xsd:element name="metadata" type="ReportMetadata"/>
             <xsd:element name="statement" type="ConformanceStatement"/>
         </xsd:sequence>
+        <!-- The language of the report's content -->
+        <xsd:attribute ref="xml:lang" use="optional"/>
     </xsd:complexType>
 
     <!-- Detailed information on a conformance statement -->
@@ -168,6 +174,8 @@
             <xsd:element name="documentation" type="xsd:string" minOccurs="0"/>
             <xsd:element name="testSuites" type="TestSuiteDocumentationList" minOccurs="0"/>
         </xsd:sequence>
+        <!-- The language of the report's content -->
+        <xsd:attribute ref="xml:lang" use="optional"/>
     </xsd:complexType>
 
     <!-- A list of test suites with their documentation -->
@@ -414,6 +422,8 @@
             <xsd:element name="steps" type="TestCaseStepsType" minOccurs="0"/>
         </xsd:sequence>
         <xsd:attribute name="id" type="xsd:string" use="required"/>
+        <!-- The language of the report's content -->
+        <xsd:attribute ref="xml:lang" use="optional"/>
     </xsd:complexType>
 
     <!-- A comment added by an administrator for a completed test session. -->
@@ -456,6 +466,8 @@
             <xsd:element name="result" type="TestResultType"/>
         </xsd:sequence>
         <xsd:attribute name="id" type="xsd:string"/>
+        <!-- The language of the report's content (for the root of a report, which is set for test case and test step reports) -->
+        <xsd:attribute ref="xml:lang" use="optional"/>
     </xsd:complexType>
 
     <!-- Report format for Decision and Loop steps -->
