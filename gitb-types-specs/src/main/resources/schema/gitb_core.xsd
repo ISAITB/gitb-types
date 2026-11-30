@@ -211,6 +211,7 @@
 				<xsd:attribute name="allowedValues" type="xsd:string"/>
 				<xsd:attribute name="allowedValueLabels" type="xsd:string"/>
 				<xsd:attribute name="defaultValue" type="xsd:string"/>
+				<xsd:attribute name="displayOrder" type="xsd:short"/>
 			</xsd:extension>
 		</xsd:simpleContent>
 	</xsd:complexType>
