@@ -535,6 +535,10 @@
                 <xsd:attribute name="showControls" type="xsd:boolean" default="true"/>
                 <xsd:attribute name="level" type="InstructionLevelOrVariable" />
 				<xsd:attribute name="report" type="xsd:boolean" default="false"/>
+				<xsd:attribute name="reportInline" type="xsd:boolean" default="false"/>
+				<xsd:attribute name="reportInlineMaxWidth" type="gitb:NumberOrVariable"/>
+				<xsd:attribute name="reportInlineMaxHeight" type="gitb:NumberOrVariable"/>
+				<xsd:attribute name="reportInlineMaxLines" type="gitb:NumberOrVariable"/>
 			</xsd:extension>
 		</xsd:complexContent>
 	</xsd:complexType>
@@ -547,6 +551,10 @@
 				<xsd:attribute name="multiple" type="gitb:BooleanOrVariable"/>
 				<xsd:attribute name="inputType" type="gitb:InputRequestInputType"/>
 				<xsd:attribute name="report" type="xsd:boolean" default="true"/>
+				<xsd:attribute name="reportInline" type="xsd:boolean" default="false"/>
+				<xsd:attribute name="reportInlineMaxWidth" type="gitb:NumberOrVariable"/>
+				<xsd:attribute name="reportInlineMaxHeight" type="gitb:NumberOrVariable"/>
+				<xsd:attribute name="reportInlineMaxLines" type="gitb:NumberOrVariable"/>
 				<xsd:attribute name="fileName" type="gitb:StringOrVariable"/>
 				<xsd:attribute name="required" type="gitb:BooleanOrVariable" default="false"/>
                 <xsd:attribute name="size" type="gitb:NumberOrVariable"/>
